@@ -49,6 +49,12 @@ Designed tools and automations for Intel’s physical-design engineers, writing 
 
 As part of Intel’s CCAD team, automated verification that physical designs complied with manufacturing specifications. The workflows encoded production rules into repeatable checks so engineers did not need to perform the verification manually.
 
+### HTML Pages Template
+
+I built a GitHub Pages starter to make AI-generated HTML documents, interactive demos, and architecture diagrams easier to share and maintain. Pages are organized by topic, get stable URLs, and retain their change history in Git. Publishing skills for Claude Code and Codex let agents publish from any project workspace to a separate, explicitly selected repository.
+
+[Explore the project →](https://github.com/snirye/html-pages-template){: .project-link}
+
 ### Quarto Presentation Generator
 
 I love creating technical presentations in Markdown, so I added AI to make better use of Quarto’s RevealJS features. The tool turns an article into a structured presentation, writes each slide with speaker notes, and outputs a renderable `.qmd` file. It supports OpenAI, Anthropic, and local Ollama models.
