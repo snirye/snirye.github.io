@@ -1,0 +1,5 @@
+{% assign cf_token = site.analytics.cloudflare_token | default: "" | strip %}
+{% unless cf_token == "" %}
+  {% capture cf_beacon %}{"token":{{ cf_token | jsonify }}}{% endcapture %}
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{{ cf_beacon | escape }}"></script>
+{% endunless %}

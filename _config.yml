@@ -46,3 +46,8 @@ words_per_minute: 200
 
 footer:
   links: []
+
+# Cloudflare Web Analytics is disabled until a public site token is set.
+analytics:
+  provider: "custom"
+  cloudflare_token: "5739d296b4634f188dcebd8f84db7260"
