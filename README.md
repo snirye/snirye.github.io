@@ -17,7 +17,7 @@ The resume content is in [`index.md`](index.md), and site-wide settings and cont
 
 ## Web analytics (optional)
 
-The site supports [Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/get-started/) without changing DNS or leaving GitHub Pages. It reports aggregate visits, page views, referrers, devices, countries, and performance. The beacon is disabled by default.
+The site supports [Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/get-started/) without changing DNS or leaving GitHub Pages. It reports aggregate visits, page views, referrers, devices, countries, and performance. The beacon is enabled when a public site token is configured; clear the token to disable it.
 
 1. Open [Cloudflare Web Analytics](https://dash.cloudflare.com/?to=/:account/web-analytics), choose **Add a site**, and enter `snirye.github.io` as the hostname. No DNS change or proxy is needed.
 2. Copy the public site token from the `data-cf-beacon` JSON in **Manage site** (not a Cloudflare API key or account secret).
